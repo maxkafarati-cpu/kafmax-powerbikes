@@ -2,31 +2,31 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Kafmax Powerbikes | Built for the long bridge home</title>
-<meta name="description" content="Kafmax Powerbikes. Ride from the garage to the lagoon, meet the line-up, then pick a body and a colour and ask about your build on WhatsApp.">
-<meta name="theme-color" content="#0f1a1c">
+<title>Kafmax Powerbikes | Real superbikes, one long ride</title>
+<meta name="description" content="Kafmax Powerbikes. Ride from the city to the open road, meet six real superbikes, compare any two and ask about one on WhatsApp.">
+<meta name="theme-color" content="#0b0d12">
 <link rel="canonical" href="https://kafmax-powerbikes.maxkafarati.workers.dev/">
 <meta property="og:title" content="Kafmax Powerbikes">
-<meta property="og:description" content="Built for the long bridge home.">
+<meta property="og:description" content="Six real superbikes. One long ride home.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kafmax-powerbikes.maxkafarati.workers.dev/">
-<meta property="og:image" content="https://kafmax-powerbikes.maxkafarati.workers.dev/img/share.jpg">
+<meta property="og:image" content="https://kafmax-powerbikes.maxkafarati.workers.dev/img/share-road.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anybody:ital,wdth,wght@0,75..150,400..900;1,75..150,400..900&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=1">
+<link rel="stylesheet" href="style.css?v=2">
 <script>document.documentElement.classList.add('js');if(matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('still')</script>
 </head>
 <body>
-<a class="skip" href="#lineup">Skip the ride, go to the line-up</a>
+<a class="skip" href="#lineup">Skip the ride, go to the bikes</a>
 
 <header id="head">
   <a class="logo" href="#top" aria-label="Kafmax Powerbikes, back to the top">
     <svg viewBox="0 0 46 28" aria-hidden="true"><path d="M8 0h7L7 28H0zM18 0h7l-8 28h-7z"/><path d="M39 0h7L33 13l6 15h-8l-6-14z"/></svg>Kafmax</a>
   <nav aria-label="Main">
-    <a href="#lineup">Line-up</a>
-    <a href="#build">Make it yours</a>
+    <a href="#lineup">The bikes</a>
+    <a href="#compare">Compare</a>
     <a href="#ask">Ask us</a>
   </nav>
   <button id="sound" type="button" aria-pressed="false"><i aria-hidden="true"><b></b><b></b><b></b></i><span>Sound off</span></button>
@@ -35,65 +35,60 @@
 <main id="top">
   <section class="ride" id="ride" data-head="light" aria-label="The ride">
     <div class="stage">
-      <picture class="poster"><source media="(max-aspect-ratio:4/5)" srcset="img/ride-tall.webp"><img src="img/ride-1.webp" alt="A yellow Kafmax superbike parked in a garage at night" width="1280" height="720" fetchpriority="high"></picture>
+      <picture class="poster"><source media="(max-aspect-ratio:4/5)" srcset="img/road-tall.webp"><img src="img/road-first.webp" alt="A rider in a dark helmet on a sportbike, neon city lights streaking behind" width="1280" height="720" fetchpriority="high"></picture>
       <canvas id="film" width="1280" height="720" aria-hidden="true"></canvas>
       <div class="shade" aria-hidden="true"></div>
 
-      <div class="say intro" data-from="-1" data-to=".075">
-        <h1>Built for the long bridge home.</h1>
-        <p>Kafmax powerbikes, drawn in Lagos. Scroll to start the engine.</p>
-        <p class="go"><a class="btn" href="#lineup">See the line-up</a><a class="btn thin" href="#build">Make it yours</a></p>
+      <div class="say intro" data-from="-1" data-to=".115">
+        <h1>Take the long way home.</h1>
+        <p>Kafmax is a collection of real superbikes. Scroll to ride.</p>
+        <p class="go"><a class="btn" href="#lineup">See the bikes</a><a class="btn thin" href="#compare">Compare two</a></p>
       </div>
-      <p class="say" data-from=".19" data-to=".34">Everything you can see is there to make it go, turn or stop.</p>
-      <p class="say right" data-from=".4" data-to=".51">Door up. Visor down.</p>
-      <p class="say right" data-from=".555" data-to=".665">You hear this part before you see it.</p>
-      <p class="say top" data-from=".74" data-to=".87">Then the whole lagoon opens up.</p>
-      <div class="say end" data-from=".94" data-to="2">
-        <h2>Now pick yours.</h2>
-        <p class="go"><a class="btn" href="#lineup">Meet the line-up</a></p>
+      <p class="say" data-from=".18" data-to=".285">Key in. Lights up.</p>
+      <p class="say" data-from=".325" data-to=".445">Gloves on. Visor down.</p>
+      <p class="say" data-from=".485" data-to=".605">The city clears after midnight.</p>
+      <p class="say right" data-from=".65" data-to=".745">Hold on through the tunnel.</p>
+      <div class="say end" data-from=".95" data-to="2">
+        <h2>Morning. Pick your bike.</h2>
+        <p class="go"><a class="btn" href="#lineup">Meet the six</a></p>
       </div>
 
-      <div class="where" aria-hidden="true"><b id="chapter">The garage</b><span><em id="num">1</em> of 6</span></div>
-      <div class="revs" aria-hidden="true"><div id="revs"></div><span><b id="kmh">0</b> km/h</span></div>
-      <div class="load" id="load" role="status">Warming up</div>
+      <div class="where" aria-hidden="true"><b id="chapter">The rider</b><span><em id="num">1</em> of 6</span></div>
+      <div class="revs" aria-hidden="true"><div id="revs"></div></div>
+      <div class="load" id="load" role="status">Loading the ride</div>
     </div>
   </section>
 
   <section class="lineup" id="lineup" data-head="dark">
     <div class="pin">
-      <div class="lead"><h2>The line-up</h2><p>Five machines, three bodies. These are concept bikes, so the figures are samples until we agree a build.</p></div>
+      <div class="lead"><h2>Six real superbikes</h2><p>Every photo is the actual machine. Power is the maker's figure in metric horsepower.</p></div>
       <div class="track" id="track"></div>
     </div>
   </section>
 
   <section class="note" data-head="dark">
-    <h2>About the two black stripes</h2>
-    <p>They come from the danfo, the yellow bus that taught Lagos how to overtake. Every Kafmax wears them low on the flank, in whatever colour you choose.</p>
+    <h2>Six ways to go very fast</h2>
+    <p>Five of them put four cylinders in a line. The Ducati folds its four into a V. The Kawasaki keeps the line and bolts on a supercharger. All six make more than 190 horsepower.</p>
   </section>
 
   <section class="grow" id="grow" data-head="dark">
     <div class="pin">
-      <figure id="growpic"><img src="img/lean.webp" alt="A rider in black leathers leaning a yellow Kafmax into a corner at dusk" width="1600" height="1000" loading="lazy"></figure>
+      <figure id="growpic"><img src="img/lean.webp" alt="A Yamaha R1 leaned over in a fast corner, orange rock blurring behind it" width="1920" height="1200" loading="lazy"></figure>
       <div class="over" id="growtext"><h2>Lean in.</h2><p>Weight low, eyes up, and let the corner come to you.</p></div>
     </div>
   </section>
 
-  <section class="build" id="build" data-head="dark">
-    <div class="lead"><h2>Make it yours</h2><p>Pick a body and a colour. Drag the bike to walk around it.</p></div>
-    <div class="turn" id="turn" tabindex="0" role="slider" aria-label="Turn the bike" aria-valuemin="0" aria-valuemax="359" aria-valuenow="0">
-      <canvas id="bike" width="1000" height="600"></canvas>
-      <svg class="hint" viewBox="0 0 120 20" aria-hidden="true"><path d="M10 10h100M18 3l-8 7 8 7M102 3l8 7-8 7"/></svg>
+  <section class="compare" id="compare" data-head="dark">
+    <div class="lead"><h2>Put two side by side</h2><p>Choose any pair from the six.</p></div>
+    <div class="duel">
+      <div class="side" data-side="0"><label>First bike<select></select></label><img alt="" width="1300" height="1000" loading="lazy"><p class="fact"></p></div>
+      <div class="side" data-side="1"><label>Second bike<select></select></label><img alt="" width="1300" height="1000" loading="lazy"><p class="fact"></p></div>
     </div>
-    <div class="pick">
-      <fieldset id="bodies"><legend>Body</legend></fieldset>
-      <fieldset id="paints"><legend>Colour</legend></fieldset>
-      <div class="rev"><button type="button" id="rev">Hold to rev</button><div class="needle" aria-hidden="true"><i id="needle"></i></div></div>
-      <p class="mine"><b id="mine"></b><a class="btn ink" id="askbuild" href="#ask">Ask about this build</a></p>
-    </div>
+    <div class="bars" id="bars" aria-live="polite"></div>
   </section>
 
   <section class="ask" id="ask" data-head="light">
-    <div><h2>Tell us what you want to ride.</h2><p>Your message opens in WhatsApp with the build filled in. Nothing is sent until you press send there.</p><p><a href="https://wa.me/2348072470751" target="_blank" rel="noopener">+234 807 247 0751</a></p></div>
+    <div><h2>Ask about a bike.</h2><p>Your message opens in WhatsApp with the bike filled in. Nothing is sent until you press send there.</p><p><a href="https://wa.me/2348072470751" target="_blank" rel="noopener">+234 807 247 0751</a></p></div>
     <form id="form">
       <label>Your name<input name="name" autocomplete="name" required maxlength="60"></label>
       <label>Where you ride<input name="area" placeholder="e.g. Lekki, Lagos" maxlength="80"></label>
@@ -105,10 +100,15 @@
 </main>
 
 <footer>
-  <p>Kafmax Powerbikes, Lagos. Bikes and scenes on this page are computer-made concepts.</p>
+  <p>Kafmax Powerbikes, Lagos. An independent showcase, not a dealer or partner of any maker. Names and trademarks belong to their owners.</p>
   <p>Website by <a href="https://allexpertstudio.maxkafarati.workers.dev" target="_blank" rel="noopener">Austin K.</a></p>
+  <details><summary>Photo and film credits</summary>
+    <p>Photos from Wikimedia Commons, cropped and adjusted for light. The edited photos keep the licence of the original.</p>
+    <ul><li><a href="https://commons.wikimedia.org/wiki/File:Ducati_Panigale_V4_SP2_30%C2%B0_anniversario_916_at_EICMA_2023_-_left_view.jpg" target="_blank" rel="noopener">Ducati Panigale V4 SP2 30° Anniversario 916</a> by Earthshaker13, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li><li><a href="https://commons.wikimedia.org/wiki/File:BMW_S1000_RR_Studio.JPG" target="_blank" rel="noopener">BMW S 1000 RR</a> by Stefan Krause, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_H2_CARBON_used_in_Top_Gun%EF%BC%9AMaverick.jpg" target="_blank" rel="noopener">Kawasaki Ninja H2 Carbon</a> by Tokumeigakarinoaoshima, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Suzuki_Hayabusa_at_Tokyo_Motor_Show_2013-1.jpg" target="_blank" rel="noopener">Suzuki Hayabusa</a> by PekePON, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Honda_CBR1000RR_Fireblade_SP1_-_Indonesia_International_Motor_Show_2018_-_April_26_2018.jpg" target="_blank" rel="noopener">Honda CBR1000RR Fireblade SP</a> by Wilzz99, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li><li><a href="https://commons.wikimedia.org/wiki/File:2015_Yamaha_YZF-R1_crop.JPG" target="_blank" rel="noopener">Yamaha YZF-R1</a> by Rainmaker47, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Yamaha_R1.jpg" target="_blank" rel="noopener">Yamaha R1 cornering</a> by driver Photographer, <a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="noopener">CC BY-SA 2.0</a></li><li><a href="https://commons.wikimedia.org/wiki/File:DSC_4535_(16665361598).jpg" target="_blank" rel="noopener">Pit straight</a> by Tom Reynolds, <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener">CC BY 2.0</a></li></ul>
+    <p>Film clips and engine sound from <a href="https://mixkit.co" target="_blank" rel="noopener">Mixkit</a>. The bikes in the film are not the six above.</p>
+  </details>
 </footer>
 <noscript><p class="nojs">Turn on JavaScript to ride. You can still reach us on <a href="https://wa.me/2348072470751">WhatsApp</a>.</p></noscript>
-<script src="app.js?v=1" defer></script>
+<script src="app.js?v=2" defer></script>
 </body>
 </html>
