@@ -1,0 +1,12 @@
+{
+  "name": "kafmax-powerbikes",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "node tools/server.js",
+    "pack": "node tools/pack.js"
+  },
+  "devDependencies": {
+    "three": "0.170.0"
+  }
+}
